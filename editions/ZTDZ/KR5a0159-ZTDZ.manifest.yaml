@@ -1,0 +1,64 @@
+canonical_identifier: bkk:krp/KR5a0159/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5a0159/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大易象數鉤深圖
+  date: '2015-08-28 23:39:18.258694'
+  source:
+    repository: kanripo
+    path: KR5a0159
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0159_000-ZTDZ.yaml, hash: 'sha256:9b39bb49cc2d8982fc07269930a3a5b7a97cc7c3cc84558cfd6c88faa9340706'}
+  - {seq: 1, filename: KR5a0159_001-ZTDZ.yaml, hash: 'sha256:9f927d4d9a6065bd8a47331c06032efe59c45df19831b3fda1ef9ea0c0ffac1d'}
+  - {seq: 2, filename: KR5a0159_002-ZTDZ.yaml, hash: 'sha256:2049f0ffc65e5d5b316df6b1b0fba5383837f9a4f7355ec5abd34e91fd9e8583'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0159_000-ZTDZ.markers.yaml, hash: 'sha256:dc9739e989e5c6a4f12277e311689547dd3c10568e0a1dbb38cfe4d6f43bd3f7'}
+  - {seq: 1, role: markers, filename: assets/KR5a0159_001-ZTDZ.markers.yaml, hash: 'sha256:a4f20150baa88eb8273a8e37e6e04b3b582d525dd308b0e5e0c72f60db3be769'}
+  - {seq: 2, role: markers, filename: assets/KR5a0159_002-ZTDZ.markers.yaml, hash: 'sha256:21d251c9caa7e6a33a407b1e80c9c00bf7f79d406b49428c5f7721a6eca8a930'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5a0159_SJB_001-030165c
+    span:
+    - body
+    - 0
+    - 7656
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5a0159_SJB_002-030188b
+    span:
+    - body
+    - 0
+    - 5467
+  label: juan 002
+  type: section
+  level: 1
+hash: sha256:988e467bd67f8d59a963e66c0e52568d403a44a844036f9595537f3d23c78c83
